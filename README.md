@@ -42,7 +42,7 @@ The script will:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/AzouzTarek/monitor_project
+   git clone https://github.com/nawreszr/monitoring
    cd monitor_project
    ```
 
